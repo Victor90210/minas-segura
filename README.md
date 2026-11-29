@@ -1,19 +1,17 @@
-# MINAS SEGURAS — versão final acadêmica
+# Minas Seguras
 
-Projeto acadêmico UNA Betim — Victor, Larissa, Nayara, Gabriela, João, Luiza e Rosana.
+Projeto acadêmico de Direito — UNA Betim.
+
+Integrantes: Nayara Porto, Rosana Chaves, Gabriela Almeida, Larissa Cristina, João Emanuel, Luiza Fernandes, Yuri Dias e João Victor.
 
 ## Publicação
-Envie `index.html`, `barragens-mg.json` e `vercel.json` à raiz do repositório GitHub. A Vercel publica automaticamente quando vinculada à branch principal.
 
-## Funcionalidades
-- Tela de apresentação acadêmica exibida uma vez por aba/sessão (reaparece em nova sessão).
-- Painel de indicadores: totais, municípios, CRI, DPA, emergência e ranking municipal; filtro por município.
-- Mapa de barragens, camada de calor, pesquisa, fichas e importação opcional de CSV.
-- Central de direitos e formulário de avaliação local.
+Coloque os arquivos desta pasta na raiz do repositório vinculado à Vercel.
 
-**Fonte**: dados do arquivo Barragens.csv fornecido ao projeto, recortados para MG. Data de extração não identificada. Não é monitoramento em tempo real, avaliação de segurança ou alerta.
+## Recursos
 
-**Nota**: imagens, fontes, Leaflet, Leaflet.heat e mosaicos OpenStreetMap exigem conexão à internet. Avaliações ficam apenas no navegador do respondente.
+Consulta de barragens, mapa e camada de calor, indicadores por município, observatório da cadeia mineral, legislação, orientações de segurança, quiz e avaliação local.
 
+## Dados e limitações
 
-Atualizacao: Observatorio da Cadeia Mineral, estudo academico em PDF, referencias e modulos educativos. Camadas novas de mapa ainda nao implementadas por falta de dados georreferenciados.
+Base SIGBM/ANM fornecida ao grupo, sem data de extração identificada. Não há monitoramento em tempo real. O mapa depende de conexão à internet e utiliza Leaflet e OpenStreetMap. As avaliações são armazenadas no navegador. As camadas adicionais do observatório ainda não foram implementadas. O PDF do estudo completo não foi incluído nos arquivos recebidos.
