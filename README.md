@@ -14,3 +14,6 @@ Envie `index.html`, `barragens-mg.json` e `vercel.json` à raiz do repositório 
 **Fonte**: dados do arquivo Barragens.csv fornecido ao projeto, recortados para MG. Data de extração não identificada. Não é monitoramento em tempo real, avaliação de segurança ou alerta.
 
 **Nota**: imagens, fontes, Leaflet, Leaflet.heat e mosaicos OpenStreetMap exigem conexão à internet. Avaliações ficam apenas no navegador do respondente.
+
+
+Atualizacao: Observatorio da Cadeia Mineral, estudo academico em PDF, referencias e modulos educativos. Camadas novas de mapa ainda nao implementadas por falta de dados georreferenciados.
